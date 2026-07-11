@@ -4,8 +4,7 @@ class Solution(object):
         :type x: int
         :rtype: bool
         """
-        s=str(x)
-        if s==s[::-1]:
+        if str(x)==str(x)[::-1]:
             return True
         else:
             return False

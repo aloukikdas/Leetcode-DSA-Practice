@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0018-4sum) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0018-4sum) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Depth-First Search
 |  |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0018-4sum) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Greedy

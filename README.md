@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0013-roman-to-integer) |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Breadth-First Search
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0014-longest-common-prefix) |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Sliding Window
 |  |
@@ -142,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0014-longest-common-prefix) |
+## Backtracking
+|  |
+| ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 <!---LeetCode Topics End-->

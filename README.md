@@ -192,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0023-merge-k-sorted-lists) |
+## Enumeration
+|  |
+| ------- |
+| [1291-sequential-digits](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1291-sequential-digits) |
 <!---LeetCode Topics End-->

@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0033-search-in-rotated-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0033-search-in-rotated-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3620-network-recovery-pathways) |

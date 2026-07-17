@@ -9,6 +9,7 @@ class Solution(object):
         def backtracking(start,curr_target,curr_combo):
             if curr_target==0:
                 ans.append(list(curr_combo))
+                return
             if curr_target<0:
                 return
             for i in range(start,len(candidates)):

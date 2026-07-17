@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0040-combination-sum-ii) |
 ## Bit Manipulation
 |  |
 | ------- |

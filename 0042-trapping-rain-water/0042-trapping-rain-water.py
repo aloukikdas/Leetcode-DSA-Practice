@@ -4,7 +4,7 @@ class Solution(object):
         :type height: List[int]
         :rtype: int
         """
-        '''if not height:
+        if not height:
             return 0
         l=0
         r=len(height)-1
@@ -24,8 +24,8 @@ class Solution(object):
                 else:
                     total+=rmax-height[r]
                 r-=1
-        return total'''
-        n=len(height)
+        return total
+        """n=len(height)
         if n<=2:
             return 0
         left=[0]*n
@@ -39,4 +39,4 @@ class Solution(object):
         totalwaters=0
         for i in range(n):
             totalwaters+=min(left[i],right[i])-height[i]
-        return totalwaters
+        return totalwaters"""

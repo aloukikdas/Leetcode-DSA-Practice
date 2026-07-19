@@ -12,7 +12,9 @@ class Solution(object):
         res=[0]*(n1+n2)
         for i in range(n1-1,-1,-1):
             for j in range(n2-1,-1,-1):
-                mul=int(num1[i])*int(num2[j])
+                digit1=ord(num1[i])-ord("0")
+                digit2=ord(num2[j])-ord("0")
+                mul=digit1*digit2
                 p1=i+j
                 p2=i+j+1
                 total=mul+res[p2]

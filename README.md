@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0143-reorder-list) |
+| [0206-reverse-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0143-reorder-list) |
+| [0206-reverse-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0206-reverse-linked-list) |
 ## String
 |  |
 | ------- |

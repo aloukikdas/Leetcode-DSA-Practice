@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0041-first-missing-positive) |
+| [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0061-rotate-list) |
+| [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0143-reorder-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 ## Math
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0061-rotate-list) |
+| [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0143-reorder-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |

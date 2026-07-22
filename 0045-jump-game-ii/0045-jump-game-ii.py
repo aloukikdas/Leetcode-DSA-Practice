@@ -1,9 +1,5 @@
-class Solution(object):
-    def jump(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
+class Solution:
+    def jump(self, nums: List[int]) -> int:
         jumps=0
         curr=0
         far=0

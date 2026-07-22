@@ -100,7 +100,6 @@ class MinSegTree:
         return res
 
 import bisect
-
 class Solution(object):
     def maxActiveSectionsAfterTrade(self, s, queries):
         """
@@ -110,12 +109,9 @@ class Solution(object):
         """
         n = len(s)
         total_s_ones = s.count('1')
-        
-        # Precompute the exact locations of every 0-block
         Z_starts = []
         Z_ends = []
         Z_lens = []
-        
         i = 0
         while i < n:
             if s[i] == '0':
@@ -127,43 +123,28 @@ class Solution(object):
                 Z_lens.append(i - start)
             else:
                 i += 1
-                
         K = len(Z_starts)
-        
-        # O[i] tracks the size of the 1-block sitting just before Z[i]
         O = [float('inf')] * K
         for j in range(1, K):
             O[j] = Z_starts[j] - Z_ends[j-1] - 1
-            
-        # S[i] tracks the merged size of Z[i] + Z[i+1]
         S = [0] * (K - 1)
         for j in range(K - 1):
             S[j] = Z_lens[j] + Z_lens[j+1]
-            
-        # Build Segment Trees for instant O(log N) lookups
         max_z_tree = MaxSegTree(Z_lens)
         min_o_tree = MinSegTree(O)
         max_sum_tree = MaxSegTree(S)
-        
         ans = []
-        
         for L, R in queries:
-            # Binary search to find the 0-blocks overlapping our query
             A = bisect.bisect_left(Z_ends, L)
             B = bisect.bisect_right(Z_starts, R) - 1
-            
             if A > B:
                 ans.append(total_s_ones)
                 continue
             if A == B:
                 ans.append(total_s_ones)
                 continue
-                
-            # Truncate the first and last 0-blocks in case the query slices them in half
             zA = min(R, Z_ends[A]) - max(L, Z_starts[A]) + 1
             zB = min(R, Z_ends[B]) - max(L, Z_starts[B]) + 1
-            
-            # 1. Calculate Max Merged
             if A + 1 == B:
                 max_merged = zA + zB
             else:
@@ -173,16 +154,12 @@ class Solution(object):
                 if B - A >= 3:
                     val3 = max_sum_tree.query(A + 1, B - 2)
                 max_merged = max(val1, val2, val3)
-                
-            # 2. Calculate Max Independent
             min_o = min_o_tree.query(A + 1, B)
             max_z = max(zA, zB)
             if B - A >= 2:
                 mid_z = max_z_tree.query(A + 1, B - 1)
                 max_z = max(max_z, mid_z)
             max_indep = max_z - min_o
-            
             max_gain = max(max_merged, max_indep)
             ans.append(total_s_ones + max_gain)
-            
         return ans

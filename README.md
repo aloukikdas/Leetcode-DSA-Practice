@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |

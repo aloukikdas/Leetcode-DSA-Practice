@@ -12,6 +12,7 @@ class Solution(object):
         prd=nums[-1]*nums[-2]
         return prd
         """
+        """
         firstmax=0
         secondmax=0
         while n>0:
@@ -23,3 +24,6 @@ class Solution(object):
             elif digit>secondmax:
                 secondmax=digit
         return firstmax*secondmax
+        """
+        m=sorted(str(n))
+        return int(m[-1])*int(m[-2])

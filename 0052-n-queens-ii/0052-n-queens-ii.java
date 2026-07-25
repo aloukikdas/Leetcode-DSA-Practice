@@ -1,28 +1,28 @@
 class Solution {
     int solCount=0;
     public int totalNQueens(int n) {
-        Set<Integer> cols=new HashSet<>();
-        Set<Integer> posd=new HashSet<>();
-        Set<Integer> negd=new HashSet<>();
+        boolean[] cols=new boolean[n];
+        boolean[] posd=new boolean[2*n];
+        boolean[] negd=new boolean[2*n];
         backtrack(0,n,cols,posd,negd);
         return solCount;
     }
-    private void backtrack(int r,int n,Set<Integer> cols,Set<Integer> posd,Set<Integer> negd){
+    private void backtrack(int r,int n,boolean[] cols,boolean[] posd,boolean[] negd){
         if (r==n){
             solCount++;
             return;
         }
         for (int c=0;c<n;c++){
-            if (cols.contains(c)||posd.contains(r+c)||negd.contains(r-c)){
+            if (cols[c]||posd[r+c]||negd[r-c+n]){
                 continue;
             }
-            cols.add(c);
-            posd.add(r+c);
-            negd.add(r-c);
+            cols[c]=true;
+            posd[r+c]=true;
+            negd[r-c+n]=true;
             backtrack(r+1,n,cols,posd,negd);
-            cols.remove(c);
-            posd.remove(r+c);
-            negd.remove(r-c);
+            cols[c]=false;
+            posd[r+c]=false;
+            negd[r-c+n]=false;
         }
     }
 }

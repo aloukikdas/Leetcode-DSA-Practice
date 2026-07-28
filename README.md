@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Prefix Sum

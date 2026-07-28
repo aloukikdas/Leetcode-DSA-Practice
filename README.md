@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0057-insert-interval) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |

@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics

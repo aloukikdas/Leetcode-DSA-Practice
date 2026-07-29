@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0062-unique-paths) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0062-unique-paths) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0062-unique-paths) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Counting

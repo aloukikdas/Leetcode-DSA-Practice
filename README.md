@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0060-permutation-sequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0234-palindrome-linked-list) |

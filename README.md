@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0065-valid-number) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3499-maximize-active-section-with-trade-i) |

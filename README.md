@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -383,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics

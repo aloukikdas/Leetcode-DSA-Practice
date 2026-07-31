@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0066-plus-one) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0066-plus-one) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |

@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0068-text-justification) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0068-text-justification) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0068-text-justification) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics

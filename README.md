@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0069-sqrtx) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0069-sqrtx) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3501-maximize-active-section-with-trade-ii) |

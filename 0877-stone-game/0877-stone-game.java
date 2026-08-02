@@ -1,6 +1,6 @@
 class Solution {
     public boolean stoneGame(int[] piles) {
-        int n=piles.length;
+        /*int n=piles.length;
         Integer[][] memo=new Integer[n][n];
         return getdiff(piles,memo,0,n-1)>0;
     }
@@ -10,6 +10,7 @@ class Solution {
         int pleft=piles[left]-getdiff(piles,memo,left+1,right);
         int pright=piles[right]-getdiff(piles,memo,left,right-1);
         memo[left][right]=Math.max(pleft,pright);
-        return memo[left][right];
+        return memo[left][right];*/
+        return true;
     }
 }

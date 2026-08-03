@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0068-text-justification) |
+| [0071-simplify-path](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0071-simplify-path) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |

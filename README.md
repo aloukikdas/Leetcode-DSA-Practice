@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0068-text-justification) |
+| [0073-set-matrix-zeroes](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2812-find-the-safest-path-in-a-grid) |

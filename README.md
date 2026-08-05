@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0076-minimum-window-substring](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0076-minimum-window-substring) |
 ## Binary Search
 |  |
 | ------- |

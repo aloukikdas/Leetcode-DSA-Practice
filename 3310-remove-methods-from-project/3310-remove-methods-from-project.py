@@ -1,11 +1,6 @@
-class Solution(object):
-    def remainingMethods(self, n, k, invocations):
-        """
-        :type n: int
-        :type k: int
-        :type invocations: List[List[int]]
-        :rtype: List[int]
-        """
+from collections import defaultdict,deque
+class Solution:
+    def remainingMethods(self, n: int, k: int, invocations: List[List[int]]) -> List[int]:
         adj=defaultdict(list)
         for u,v in invocations:
             adj[u].append(v)

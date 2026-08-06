@@ -1,18 +1,11 @@
-class Solution(object):
-    def smallestNumber(self, n, t):
-        """
-        :type n: int
-        :type t: int
-        :rtype: int
-        """
+class Solution:
+    def smallestNumber(self, n: int, t: int) -> int:
         while True:
             n1=n
-            prd=1
+            p=1
             while n1>0:
-                digit=n1%10
-                prd*=digit
+                p*=n1%10
                 n1//=10
-            if prd%t==0:
+            if p%t==0:
                 return n
-            else:
-                n+=1
+            n+=1

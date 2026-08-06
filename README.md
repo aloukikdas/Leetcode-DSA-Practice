@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 | [1260-shift-2d-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3310-remove-methods-from-project) |
@@ -382,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
 | ------- |

@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0074-search-a-2d-matrix) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3501-maximize-active-section-with-trade-ii) |

@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0089-gray-code) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
@@ -418,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
+| [0089-gray-code](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0089-gray-code) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Bit Manipulation
 |  |
@@ -425,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0089-gray-code) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |

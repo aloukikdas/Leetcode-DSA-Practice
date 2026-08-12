@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0091-decode-ways) |
+| [0093-restore-ip-addresses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0093-restore-ip-addresses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0093-restore-ip-addresses) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Bit Manipulation
 |  |

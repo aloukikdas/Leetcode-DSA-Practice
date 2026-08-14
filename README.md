@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0089-gray-code) |
+| [0096-unique-binary-search-trees](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0096-unique-binary-search-trees) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0096-unique-binary-search-trees) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1140-stone-game-ii) |
@@ -581,13 +583,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0096-unique-binary-search-trees) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0096-unique-binary-search-trees) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->

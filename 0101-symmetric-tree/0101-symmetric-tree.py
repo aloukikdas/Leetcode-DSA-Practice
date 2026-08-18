@@ -10,6 +10,7 @@ class Solution(object):
         :type root: Optional[TreeNode]
         :rtype: bool
         """
+        """
         if not root:
             return True
         def checkMirror(left,right):
@@ -23,3 +24,17 @@ class Solution(object):
             inner=checkMirror(left.right,right.left)
             return outer and inner
         return checkMirror(root.left,root.right)
+        """
+        # FOLLOW UP
+        if not root:
+            return True
+        q=deque([(root.left,root.right)])
+        while q:
+            left,right=q.popleft()
+            if not left and not right:
+                continue
+            if not left or not right or left.val!=right.val:
+                return False
+            q.append((left.left,right.right))
+            q.append((left.right,right.left))
+        return True

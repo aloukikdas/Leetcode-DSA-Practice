@@ -6,7 +6,6 @@ class Solution(object):
         :rtype: int
         """
         row_blocks = collections.defaultdict(int)
-        
         for row, seat in reservedSeats:
             if 2 <= seat <= 5:
                 row_blocks[row] |= 1

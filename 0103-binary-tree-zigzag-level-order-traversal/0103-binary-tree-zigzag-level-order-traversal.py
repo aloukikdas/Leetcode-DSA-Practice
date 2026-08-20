@@ -12,15 +12,12 @@ class Solution(object):
         """
         if not root:
             return []
-        
         result = []
         queue = deque([root])
         left_to_right = True
-        
         while queue:
             level_size = len(queue)
             current_level = deque()
-            
             for _ in range(level_size):
                 node = queue.popleft()
                 if left_to_right:

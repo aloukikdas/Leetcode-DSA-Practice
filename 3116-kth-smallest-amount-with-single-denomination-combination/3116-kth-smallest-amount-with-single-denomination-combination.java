@@ -14,13 +14,10 @@ class Solution {
                 filtered.add(c);
             }
         }
-
         int n = filtered.size();
         int numSubsets = (1 << n) - 1;
         long[] lcms = new long[numSubsets];
         int[] signs = new int[numSubsets];
-        
-        // Precompute LCM and PIE sign
         for (int i = 1; i <= numSubsets; i++) {
             long currentLcm = 1;
             int bits = 0;
@@ -33,20 +30,15 @@ class Solution {
             lcms[i - 1] = currentLcm;
             signs[i - 1] = (bits % 2 == 1) ? 1 : -1;
         }
-
-        // Binary Search
         long left = 1;
         long right = (long) filtered.get(0) * k;
         long ans = right;
-
         while (left <= right) {
             long mid = left + (right - left) / 2;
             long count = 0;
-            
             for (int i = 0; i < numSubsets; i++) {
                 count += signs[i] * (mid / lcms[i]);
             }
-            
             if (count >= k) {
                 ans = mid;
                 right = mid - 1;
@@ -54,10 +46,8 @@ class Solution {
                 left = mid + 1;
             }
         }
-        
         return ans;
     }
-
     private long gcd(long a, long b) {
         while (b != 0) {
             long temp = b;
@@ -66,7 +56,6 @@ class Solution {
         }
         return a;
     }
-
     private long lcm(long a, long b) {
         return (a / gcd(a, b)) * b;
     }

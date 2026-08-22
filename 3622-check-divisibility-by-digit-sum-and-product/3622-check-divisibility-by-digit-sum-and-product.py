@@ -4,6 +4,7 @@ class Solution(object):
         :type n: int
         :rtype: bool
         """
+        """
         num=[]
         sum=0
         prd=1
@@ -14,4 +15,16 @@ class Solution(object):
             prd*=i
         if n%(sum+prd)!=0:
             return False
-        return True
+        return True"""
+        sum=0
+        prd=1
+        temp=n
+        while temp>0:
+            d=temp%10
+            sum+=d
+            prd*=d
+            temp//=10
+        if n%(sum+prd)==0:
+            return True
+        else:
+            return False

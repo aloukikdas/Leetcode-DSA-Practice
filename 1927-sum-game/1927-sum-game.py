@@ -6,11 +6,8 @@ class Solution(object):
         """
         n = len(num)
         half = n // 2
-        
         left_sum, right_sum = 0, 0
         left_q, right_q = 0, 0
-        
-        # Tally up the left half
         for i in range(half):
             if num[i] == '?':
                 left_q += 1

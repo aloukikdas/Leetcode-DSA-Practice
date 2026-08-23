@@ -12,7 +12,6 @@ class Solution(object):
         :rtype: Optional[TreeNode]
         """
         inorder_map = {val: idx for idx, val in enumerate(inorder)}
-        
         def build(in_start, in_end):
             if in_start > in_end:
                 return None

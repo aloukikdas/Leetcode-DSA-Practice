@@ -20,15 +20,9 @@ class Solution(object):
             for _ in range(level_size):
                 curr = q.popleft()
                 current_level.append(curr.val)
-                
-                # Send the children to the back of the line for the next round
                 if curr.left:
                     q.append(curr.left)
                 if curr.right:
                     q.append(curr.right)
-                    
-            # The Magic Trick: Push the completed level to the FRONT of our results
             res.appendleft(current_level)
-            
-        # Convert the deque back to a standard list for LeetCode's expected return type
         return list(res)

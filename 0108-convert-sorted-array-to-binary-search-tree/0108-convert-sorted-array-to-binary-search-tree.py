@@ -13,7 +13,7 @@ class Solution(object):
         def buildbst(left,right):
             if left>right:
                 return None
-            mid=(left+right)//2
+            mid=left+(right-left)//2
             node=TreeNode(nums[mid])
             node.left=buildbst(left,mid-1)
             node.right=buildbst(mid+1,right)

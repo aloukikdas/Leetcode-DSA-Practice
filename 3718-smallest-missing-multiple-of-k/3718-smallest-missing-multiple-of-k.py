@@ -5,9 +5,7 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
-        if k not in nums:
-            return k
-        i=2
+        i=1
         while True:
             if k*i not in nums:
                 return k*i

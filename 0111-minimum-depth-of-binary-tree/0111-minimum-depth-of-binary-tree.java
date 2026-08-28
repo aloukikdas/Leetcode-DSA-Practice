@@ -42,11 +42,8 @@ class Solution {
                     q.add(curr.right);
                 }
             }
-            
-            // We finished scanning this level, step down one more layer
             currentDepth++;
         }
-        
         return 0;
     }
 }

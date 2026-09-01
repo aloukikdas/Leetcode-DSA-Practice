@@ -1,10 +1,5 @@
-class Solution(object):
-    def numDistinct(self, s, t):
-        """
-        :type s: str
-        :type t: str
-        :rtype: int
-        """
+class Solution:
+    def numDistinct(self, s: str, t: str) -> int:
         if len(t)>len(s):
             return 0
         dp=[0]*(len(t)+1)

@@ -1,9 +1,5 @@
-class Solution(object):
-    def uniformArray(self, nums1):
-        """
-        :type nums1: List[int]
-        :rtype: bool
-        """
+class Solution:
+    def uniformArray(self, nums1: list[int]) -> bool:
         MIN=min(nums1)
         if MIN%2!=0:
             return True

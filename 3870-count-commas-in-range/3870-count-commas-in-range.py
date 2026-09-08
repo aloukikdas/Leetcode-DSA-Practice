@@ -4,7 +4,6 @@ class Solution(object):
         :type n: int
         :rtype: int
         """
-        if n>=1000:
-            return (n-1000)+1
-        else:
+        if n<1000:
             return 0
+        return n-999

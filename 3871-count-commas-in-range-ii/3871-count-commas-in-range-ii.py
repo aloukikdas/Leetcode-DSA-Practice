@@ -7,6 +7,6 @@ class Solution(object):
         ans=0
         step=1000
         while n>=step:
-            ans+=(n-step+1)
+            ans+=n-step+1
             step*=1000
         return ans

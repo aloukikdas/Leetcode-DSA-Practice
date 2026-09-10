@@ -449,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3310-remove-methods-from-project) |
@@ -714,6 +715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -738,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Search Tree
 |  |
 | ------- |

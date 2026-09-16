@@ -1,5 +1,5 @@
-class Solution {
-    private static final int MOD = 1_000_000_007;
+public class Solution {
+    private static final int MOD = 1000000007;
     public int numberOfSets(int n, int k) {
         int totalN = n + k - 1;
         int r = 2 * k;
@@ -11,14 +11,14 @@ class Solution {
             numerator = (numerator * (totalN - i + 1)) % MOD;
             denominator = (denominator * i) % MOD;
         }
-        return (int) ((numerator * modInverse(denominator, MOD - 2)) % MOD);
+        return (int)((numerator * ModInverse(denominator, MOD - 2)) % MOD);
     }
-    private long modInverse(long base, long exp) {
+    private long ModInverse(long baseVal, long exp) {
         long res = 1;
-        base %= MOD;
+        baseVal %= MOD;
         while (exp > 0) {
-            if ((exp & 1) == 1) res = (res * base) % MOD;
-            base = (base * base) % MOD;
+            if ((exp & 1) == 1) res = (res * baseVal) % MOD;
+            baseVal = (baseVal * baseVal) % MOD;
             exp >>= 1;
         }
         return res;

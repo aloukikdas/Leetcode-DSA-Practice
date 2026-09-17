@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0207-course-schedule) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0207-course-schedule) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0207-course-schedule) |
 | [3620-network-recovery-pathways](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3620-network-recovery-pathways) |
 ## Divide and Conquer
 |  |
@@ -476,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0207-course-schedule) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2685-count-the-number-of-complete-components) |
@@ -789,4 +793,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0836-rectangle-overlap) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->

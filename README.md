@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0835-image-overlap](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0835-image-overlap) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0115-distinct-subsequences) |
+| [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1140-stone-game-ii) |
@@ -493,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0088-merge-sorted-array) |
+| [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1331-rank-transform-of-an-array) |
@@ -513,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1386-cinema-seat-allocation) |
 | [1927-sum-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1927-sum-game) |

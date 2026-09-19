@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0518-coin-change-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0518-coin-change-ii) |
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0115-distinct-subsequences) |
 | [0322-coin-change](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0516-longest-palindromic-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
@@ -818,6 +820,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -840,4 +843,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0141-linked-list-cycle) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->

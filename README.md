@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0198-house-robber](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0200-number-of-islands) |
+| [0213-house-robber-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |

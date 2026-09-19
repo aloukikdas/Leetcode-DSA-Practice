@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0115-distinct-subsequences) |
 | [0516-longest-palindromic-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1143-longest-common-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1143-longest-common-subsequence) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1927-sum-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1927-sum-game) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -416,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0518-coin-change-ii) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1140-stone-game-ii) |
+| [1143-longest-common-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1143-longest-common-subsequence) |
 | [1301-number-of-paths-with-max-score](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1301-number-of-paths-with-max-score) |
 | [1406-stone-game-iii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -847,4 +849,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->

@@ -334,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0115-distinct-subsequences) |
+| [0516-longest-palindromic-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1927-sum-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1927-sum-game) |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
+| [0516-longest-palindromic-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0518-coin-change-ii) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1140-stone-game-ii) |

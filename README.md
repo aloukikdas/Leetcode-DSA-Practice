@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0162-find-peak-element](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0213-house-robber-ii) |
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0162-find-peak-element](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0162-find-peak-element) |
 | [0300-longest-increasing-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0875-koko-eating-bananas](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0875-koko-eating-bananas) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |

@@ -358,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0115-distinct-subsequences) |
 | [0516-longest-palindromic-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
+| [0678-valid-parenthesis-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1096-brace-expansion-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0516-longest-palindromic-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0518-coin-change-ii) |
+| [0678-valid-parenthesis-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1140-stone-game-ii) |
 | [1143-longest-common-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1143-longest-common-subsequence) |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0435-non-overlapping-intervals) |
+| [0678-valid-parenthesis-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -662,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0234-palindrome-linked-list) |
+| [0678-valid-parenthesis-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1096-brace-expansion-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -919,6 +923,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |

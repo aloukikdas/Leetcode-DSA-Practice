@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0200-number-of-islands](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0207-course-schedule) |
+| [0301-remove-invalid-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0322-coin-change) |
 | [1096-brace-expansion-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0115-distinct-subsequences) |
+| [0301-remove-invalid-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0516-longest-palindromic-subsequence](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0856-score-of-parentheses) |
@@ -638,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0113-path-sum-ii) |
+| [0301-remove-invalid-parentheses](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aloukikdas/Leetcode-DSA-Practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Bit Manipulation
